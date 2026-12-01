@@ -11,10 +11,15 @@ Array.from(buttons).forEach((button)=>{
             document.querySelector('input').value = string;
         }
         else {
-             console.log(e.target)
-        string = string  + e.target.innerHTML;
-        document.querySelector('input').value = string;
-        } //edike if else ta use na korle answer er sathe equal sign show kore
+            try{
+                console.log(e.target)
+                 string = string  + e.target.innerHTML;
+                document.querySelector('input').value = string;
+            }
+            catch(error){
+                console.log("You are giving wrong input");
+            }
+        }
+        }) //edike if else ta use na korle answer er sathe equal sign show kore
        
     });
-});
